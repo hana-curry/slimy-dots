@@ -7,7 +7,7 @@
         bluetooth, battery, fonts,
         quickshell, fish, flatpak,
         pipewire, sddm, firewall,
-        kitty
+        kitty, firefox
       ] 
 
     - role: hyprland
@@ -45,3 +45,6 @@
 
     - role: kitty
       tags: kitty
+
+    - role: firefox
+      tags: firefox

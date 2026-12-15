@@ -13,6 +13,8 @@
       - python
       - python-github3py
       - base-devel
+      - less
+      - openssh
     state: present
 
 - name: Install graphic drivers

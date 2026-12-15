@@ -1,0 +1,95 @@
+{
+  "policies": {
+    "DisplayBookmarksToolbar": "never",
+    "DisableFeedbackCommands": true,
+    "DisableSetDesktopBackground": true,
+    "PrivateBrowsingModeAvailability": 1,
+    "TranslateEnabled": false,
+    "AppAutoUpdate": true,
+    "DownloadDirectory": "${home}/Downloads",
+    "StartDownloadsInTempDirectory": true,
+    "ExtensionInstallForcelist": [
+      "uBlock0@raymondhill.net"
+    ],
+    "AIControls": {
+      "Default": {
+        "Locked": true,
+        "Value": "blocked"
+      }
+    },
+    "SanitizeOnShutdown": {
+      "History": true,
+      "Cache": true,
+      "Cookies": true,
+      "FormData": true,
+      "SiteSettings": false,
+      "Sessions": false,
+      "Exceptions": [
+        "https://github.com",
+	      "https://proton.me"
+      ],
+      "Locked": true
+    },
+    "DisableAccounts": true,
+    "DisableFirefoxScreenshots": true,
+    "DisableFirefoxStudies": true,
+    "DisableForgetButton": true,
+    "DisableProfileRefresh": true,
+    "DisableRemoteImprovements": true,
+    "DisableTelemetry": true,
+    "GenerativeAI": {
+      "Enabled": false,
+      "Chatbot": false,
+      "LinkPreviews": false,
+      "TabGroups": false,
+      "Locked": true
+    },
+    "UserMessaging": {
+      "ExtensionRecommendations": false,
+      "FeatureRecommendations": false,
+      "UrlbarInterventions": false,
+      "SkipOnboarding": true,
+      "MoreFromMozilla": false,
+      "FirefoxLabs": false,
+      "Locked": true
+    },
+    "PasswordManagerEnabled": false,
+    "FirefoxSuggest": {
+      "WebSuggestions": false,
+      "SponsoredSuggestions": false,
+      "ImproveSuggest": false,
+      "Locked": true
+    },
+    "SearchEngines": {
+      "Default": "DuckDuckGo",
+      "PreventInstalls": true,
+      "Remove": [
+        "Bing",
+        "Google",
+        "Perplexity",
+        "Reddit",
+        "Wikipedia (en)",
+        "YouTube",
+        "eBay",
+	      "Ecosia",
+	      "Qwant"
+      ]
+    },
+    "SearchSuggestEnabled": false,
+    "FirefoxHome": {
+      "Search": true,
+      "TopSites": false,
+      "SponsoredTopSites": false,
+      "Highlights": false,
+      "Pocket": false,
+      "Stories": false,
+      "SponsoredPocket": false,
+      "SponsoredStories": false,
+      "Snippets": false,
+      "Widgets": {
+        "Enabled": false
+      },
+      "Locked": true
+    }
+  }
+}

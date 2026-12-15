@@ -1,6 +1,8 @@
 myhosts:
   vars:
     username: 'hananas'
+    ansible_connection: local
+    ansible_python_interpreter: "{{ansible_playbook_python}}"
   hosts:
-    distant_laptop:
-      ansible_host: 192.168.0.142
+    current_laptop:
+      ansible_host: localhost

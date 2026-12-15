@@ -1,0 +1,19 @@
+- name: Install Firefox
+  become: true
+  community.general.pacman:
+    name: firefox
+
+- name: "check that the /etc/firefox/policies/ folders exists"
+  become: true
+  ansible.builtin.file:
+    path: /etc/firefox/policies
+    state: directory
+    mode: "0755"
+
+- name: "Copy the firefox policies (policies.json) in /etc/firefox/policies/"
+  become: true
+  ansible.builtin.copy:
+    src: policies.json
+    dest: /etc/firefox/policies/
+    force: true
+
